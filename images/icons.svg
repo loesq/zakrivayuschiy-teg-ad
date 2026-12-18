@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <symbol id="disk" viewBox="0 0 24 24">
+    <path fill="currentColor" fill-rule="evenodd" d="M2 2h17l3 3v17H2zm3 2v7h14V4h-3v5h-3V4zm1 10v6h12v-6z"/>
+  </symbol>
+  <use href="#disk"/>
+</svg>
