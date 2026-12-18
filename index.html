@@ -1,18 +1,228 @@
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
-  </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Закрывающий тег</title>
+  <link rel="icon" href="./images/icons.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./fonts/fonts.css" />
+  <link rel="stylesheet" href="./styles/variables.css" />
+  <link rel="stylesheet" href="./styles/globals.css" />
+  <link rel="stylesheet" href="./styles/style.css" />
+  <link rel="stylesheet" href="./styles/animations.css" />
+</head>
+<body class="page">
+  <header class="header">
+    <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+    <h1 class="header__title">Закрывающий тег</h1>
+  </header>
+  <main class="content">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__media">
+          <img class="card__image filter-1" src="./images/stage-1.png" alt="Пиксельный горный пейзаж, этап 1" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/html&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>Первый шаг — настроить редактор, создать папку проекта и открыть свою страницу в браузере.</p>
+          <p>Знакомая кнопка «Открыть файл» обрела новый смысл: за ней оказался сайт, который можно менять самому.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+        <div class="card__media">
+          <img class="card__image filter-2" src="./images/stage-2.png" alt="Пиксельный горный пейзаж, этап 2" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/css&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>Пустой файл давал свободу, но в нём было трудно выбрать первую строку.</p>
+          <p>Помогло простое правило: сначала добавить содержание, затем разобраться, как его оформить.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">1 спринт: А если не получится?</h2>
+        <div class="card__media">
+          <img class="card__image filter-3" src="./images/stage-3.png" alt="Пиксельный горный пейзаж, этап 3" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/flex&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>Пункты меню упорно оставались друг под другом, пока я не посмотрел, как устроен их контейнер.</p>
+          <p>В инструментах разработчика стало видно, какое правило отвечает за направление элементов.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+        <div class="card__media">
+          <img class="card__image filter-4" src="./images/stage-4.png" alt="Пиксельный горный пейзаж, этап 4" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/grid&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>Когда карточки впервые выстроились в сетку, я заметил, что всё ещё расходятся отступы.</p>
+          <p>Сравнивать страницу с макетом оказалось проще по частям: сначала сетка, затем текст и отдельные детали.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+        <div class="card__media">
+          <img class="card__image filter-5" src="./images/stage-5.png" alt="Пиксельный горный пейзаж, этап 5" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/a11y&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>Страница должна оставаться понятной и тем, кто перемещается по ней с клавиатуры.</p>
+          <p>Я прошёл по ссылкам клавишей Tab и увидел, где нужно лучше обозначить фокус.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+        <div class="card__media">
+          <img class="card__image filter-6" src="./images/stage-6.png" alt="Пиксельный горный пейзаж, этап 6" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/media&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>На узком экране элементы перестали помещаться в одну строку.</p>
+          <p>Я начал с мобильного расположения, а затем добавил колонки для широкого экрана.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+        <div class="card__media">
+          <img class="card__image filter-7" src="./images/stage-7.png" alt="Пиксельный горный пейзаж, этап 7" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/filter&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>Иногда после нескольких попыток уже трудно понять, откуда взялась ошибка.</p>
+          <p>Небольшой перерыв и проверка одного свойства за раз помогли вернуться к задаче.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <h2 class="card__title">«Сейчас я здесь»</h2>
+        <div class="card__media">
+          <img class="card__image filter-8" src="./images/stage-8.png" alt="Пиксельный горный пейзаж, этап 8" loading="lazy" />
+          <span class="card__label" aria-hidden="true">&lt;/focus&gt;</span>
+        </div>
+        <div class="card__content">
+          <p>Теперь я могу собрать страницу, проверить её на разных экранах и разобраться с состояниями кнопок.</p>
+          <p>Следующий шаг — научиться связывать интерфейс с данными и менять его по действиям пользователя.</p>
+          <div class="card__actions">
+            <button type="button" class="card__icon-button" aria-label="Поставить или снять отметку «Нравится»">
+              <svg class="like-icon" width="39" height="36" viewBox="0 0 39 36" aria-hidden="true">
+              <g class="heart">
+                <path class="contour" d="M7 8h9v3h3V8h9v3h3v9h-3v3h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3v-3H7z" />
+                <path class="main-body" d="M10 11h6v3h6v-3h6v9h-3v3h-3v3h-3v-3h-3v-3h-3v-3h-3z" />
+                <path class="core" d="M16 14h6v3h3v3h-3v3h-3v-3h-3z" />
+              </g>
+              <path class="sparks" d="M2 5h3v3H2zM33 5h3v3h-3zM2 24h3v3H2zM33 24h3v3h-3zM18 1h3v3h-3zM18 32h3v3h-3z" />
+            </svg>
+            </button>
+            <button type="button" class="button card__like-button"><span class="button__text">Like</span></button>
+          </div>
+        </div>
+      </article>
+    <button class="button save-button" type="button" onclick="document.getElementById('save-dialog').showModal()" aria-controls="save-dialog">
+      <svg class="disk" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><use href="./images/icons.svg#disk"></use></svg>
+      <span class="button__text">Сохранить на память</span>
+    </button>
+  </main>
+  <dialog class="dialog" id="save-dialog" aria-labelledby="dialog-title">
+    <div class="dialog__message">
+      <svg class="disk" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><use href="./images/icons.svg#disk"></use></svg>
+      <p id="dialog-title">Вставьте дискету, чтобы продолжить</p>
+    </div>
+    <form method="dialog">
+      <button class="button dialog__button" type="submit"><span class="button__text">ОК</span></button>
+    </form>
+  </dialog>
+  <script src="./scripts/like.js"></script>
+</body>
 </html>
